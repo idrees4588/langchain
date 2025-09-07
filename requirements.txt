@@ -1,0 +1,13 @@
+# Core Dependencies
+streamlit
+langchain
+langchain-google-genai
+google-generativeai
+python-dotenv
+
+# File Processing
+pypdf
+python-docx
+
+# Utilities
+requests
